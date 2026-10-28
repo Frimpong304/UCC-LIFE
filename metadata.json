@@ -1,0 +1,6 @@
+{
+  "name": "Accra & Lagos Life: The West African Dream",
+  "description": "UCC Life by Paul Kissi Frimpong: The ultimate University of Cape Coast campus simulation game. Navigate quizzes, halls (Casford, ATL, Oguaa, Valco, Adehye), Sam Jonah Library TDBs, Pragya rides, Gob3, and graduate with First Class honors!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
