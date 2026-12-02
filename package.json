@@ -1,7 +1,10 @@
 {
-  "name": "react-example",
+  "name": "ucc-life",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "UCC Life by Paul Kissi Frimpong — University of Cape Coast campus life simulation game.",
+  "author": "Paul Kissi Frimpong <paulfrimpong304@gmail.com>",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
